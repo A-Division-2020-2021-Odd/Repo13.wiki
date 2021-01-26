@@ -25,4 +25,4 @@
 |4|Which shape biscuit do you like ?|circle| Yes|||
 |5|What addition things would you like?|sugar |Yes|||
 |6|Which shape do you like to have?|cycle |Yes|||
-|7|How much time would you wait for your order?|20sec||yes||
+|7|How much time would you wait for your order?|20sec||Yes||
