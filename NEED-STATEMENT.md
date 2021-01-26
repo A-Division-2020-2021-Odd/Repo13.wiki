@@ -10,7 +10,7 @@
 * Public
 
 
-# APPILCATIONS OF THIS MACHINE
+# Applications Of This Machine
 * Student Hostels
 * College Canteens
 * Hotels
