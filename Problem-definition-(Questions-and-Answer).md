@@ -1,10 +1,10 @@
-# 4. List of questions and answers for user1(client)
+# 4. List Of Questions And Answers For User1(Client)
 |Sl.NO |Frame the question and ask your partner| Answer| Objective| Constraints| Function|
 |------|---------------------------------------|-------|----------|------------|---------|
 |1|What size should the machine be?|1.5*1.5*1.5| |Yes| |
 |2|How much weight should it be?|2 kg| |Yes| |
-|3|How many biscuit should it store?|500| |Yes| |
-|4|How much cream will you use?|1 kg||Yes||
+|3|How many biscuit should it store?|50| |Yes| |
+|4|How much cream will you use?|400g||Yes||
 |5|How many biscuit would you like to produce in a minute?|10||Yes||
 |6|What is your budget ?|Rs4000||Yes||
 |7|Do you require different type of shape?|No| Yes|||
@@ -16,7 +16,7 @@
 |13|Do you require alert message when cream is at the end?|Yes|||Yes|
 |14|Do you require alert message when biscuit is at the end?|Yes|||Yes|
 
-# 5.List of questions and answers for user2(student)
+# 5.List Of Questions And Answers For User2(Student)
 | Sl.No |Frame the question and ask your partner| Answer | objective | Constraints| Functions|
 |-------|---------------------------------------|--------|-----------|------------|----------|
 |1|Do you require semi automatic or automatic machine?||  semi automatic| Yes|||
