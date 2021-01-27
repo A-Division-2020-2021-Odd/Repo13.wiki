@@ -1,7 +1,7 @@
 # 4. List Of Questions And Answers For User1(Client)
 |Sl.NO |Frame the question and ask your partner| Answer| Objective| Constraints| Function|
 |------|---------------------------------------|-------|----------|------------|---------|
-|1|What size should the machine be?|1.5*1.5*1.5| |Yes| |
+|1|What size should the machine be?|1.5*,1.5*,1.5| |Yes| |
 |2|How much weight should it be?|2 kg| |Yes| |
 |3|How many biscuit should it store?|50| |Yes| |
 |4|How much cream will you use?|400g||Yes||
