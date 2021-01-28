@@ -9,7 +9,10 @@ in order to design and build biscuit sandwich machine one must obtain myriad of 
 
 ## Youtube Videos
 https://youtu.be/aVsPYN3v5qM
+
 This videos shows the dropping of biscuit on top another and also the dispensing of cream using sensors, motors and gears
+
 https://youtu.be/Ml9_oHSplLU
+
 This video shows the alignment of biscuit on the conveyor belt
 
