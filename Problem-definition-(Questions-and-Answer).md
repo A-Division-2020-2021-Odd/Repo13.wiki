@@ -41,6 +41,22 @@
 |5|The machine should be portable|Client|Unique|
 
 
+### 7.CONSOLIDATION OF CONSTRAINTS
+|SL.No|Use of Constraints|User group|[Commom,Unique or Contradictory]
+|-----|------------------|-----------|-------------------------------|
+|1|The machine should have dimensions 1.5*,1.5*,1.5* feet|Client|Unique|
+|2|The machine should be maximum of 2 kg|Client|Unique|
+|3|Biscuit Sandwich should be 1 flavoured|Students|Contradiction|
+|4|Biscuit Sandwich should be 1 layered|Students|Unique|
+|5|The budget is Rs 4000|Client|Unique|
+|6|5 biscuits should be produced per minute|Client|Unique|
+|7|500 grams of cream space is required|Client|Unique|
+|8|machine should work continously for 1 hour|Client|Unique|
+
+
+
+
+
 
 
 
