@@ -3,11 +3,43 @@
 ## Need Statement
 For the hostel students, there is a need of biscuit sandwich machine which can produce sandwiched biscuits automatically.
 
-## Introduction
+## Introduction:
  A Biscuit Sandwich machine produce sandwiched biscuit with cream in between 2 biscuits with the use of mechanical components like motors, gears, sensors.
 in order to design and build biscuit sandwich machine one must obtain myriad of crucial skills, including knowledge of electrical and mechanical engineering, computer science. From programming micro controllers to using motors, gears and sensors we still have an artistic mind about look, feel, transportability etc.
 
-## Youtube Videos
+## Advantages of Biscuit Sandwich Machine:
+
+* The machine will save most of the space. 
+* It will be a semi automatic machine, which will reduce the effort of staff.
+* It will help to reduce the number of staff.
+* Number of biscuit can be counted 
+
+## Components Required For Building biscuit sandwich Machine:
+|Sl.No|Components|Mechanism And Principle Identifer|Image|
+|-----|----------|---------------------------------|-----|
+|1|DC motor|Eletrical machine coverts electrical energy into mechanical chassis, for the use of Movement of biscuit |![](https://potentiallabs.com/cart/image/cache/catalog/nov-dec/419viMKXWyL._SX425_-800x800.jpg)|
+|2|Jumper Wires| jumper wires are simply wires that have connector pins at each end ,allowing them to be used to connect two points to each other without soldering|![Jumper wires](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTC25T-ECBz7osN9J1HqRsHV6g6bWOkK8LSLiG9VUTukrE7E0jAMo9SvGMSZLHuVgdk4V6NjTw9&usqp=CAc)|
+|3|Arduino mega2560| Arduino is an open source micro controller ,It processes the input data and give output commaands|![Arduino](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQI3sx87eQRpcLlv8ZJwYxinJrciKBOzDPSRA&usqp=CAU)|
+|4|IR Sensor |IR Sensor is an electronic device that measure and detects infrared radiation in its surrounding environment|![Sensor](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSC6uxvetcVqYExGXanln8kjIducFsByk8E7Q&usqp=CAU)|
+
+## Cost Estimation:
+
+|Sl.No| Components|Cost|
+|-----|-----------|----|
+|1|DC Motor|120|
+|2|jumper wires|100|
+|3|Arduino Mega2560|850|
+|4|IR Sensor|200|
+
+## Source Of Information:
+
+The information regarding the source is collected by the following source.
+
+* Subject Experts
+* Journals
+* internet(youtube , wikepedia)
+
+## Refrence:
 https://youtu.be/aVsPYN3v5qM
 
 This videos shows the dropping of biscuit on top another and also the dispensing of cream using sensors, motors and gears
