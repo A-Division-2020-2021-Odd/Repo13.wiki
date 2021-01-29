@@ -1,3 +1,4 @@
+# Problem Definition
 # 4. List Of Questions And Answers For User1(Client)
 |Sl.NO |Frame the question and ask your partner| Answer| Objective| Constraints| Function|
 |------|---------------------------------------|-------|----------|------------|---------|
@@ -52,7 +53,7 @@
 |7|500 grams of cream space is required|Client|Unique|
 |8|machine should work continously for 1 hour|Client|Unique|
 
-### C.CONSOLIDATION OF FUNCTIONS
+### 8.CONSOLIDATION OF FUNCTIONS
 |SL.No|Use of Constraints|User group|[Common,Unique or Contradictory]|
 |-----|------------------|----------|------------------------------|
 |1|Time buzzer is required|Client|Unique|
