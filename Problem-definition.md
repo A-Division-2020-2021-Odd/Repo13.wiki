@@ -1,5 +1,5 @@
 # Problem Definition
-# 4. List Of Questions And Answers For User1(Client)
+# * List Of Questions And Answers For User1(Client)
 |Sl.NO |Frame the question and ask your partner| Answer| Objective| Constraints| Function|
 |------|---------------------------------------|-------|----------|------------|---------|
 |1|What size should the machine be?|1.5*,1.5*,1.5| |Yes| |
@@ -18,7 +18,7 @@
 |14|Do you require alert message when biscuit is at the end?|Yes|||Yes|
 
 
-# 5.List Of Questions And Answers For User2(Student)
+# * List Of Questions And Answers For User2(Student)
 | Sl.No |Frame the question and ask your partner| Answer | objective | Constraints| Functions|
 |-------|---------------------------------------|--------|-----------|------------|----------|
 |1|Do you require semi automatic or automatic machine?||  semi automatic| Yes|||
@@ -32,7 +32,7 @@
 
 ## CONSOLIDATION OF  OBJECTIVES,CONSTRAINTS AND FUNCTIONS
 
-### 6. CONSOLIDATION OF OBJECTIVES
+### *  CONSOLIDATION OF OBJECTIVES
 |SL.NO| List of OBJECTIVE|User group|[Common,Unique or Contradictory]|
 |-----|------------------|----------|--------------------------------|
 |1|The shape of the biscuit should be circle|Students|Unique|
@@ -41,7 +41,7 @@
 |4|The machine should be semi-automatic|Client|Unique|
 |5|The machine should be portable|Client|Unique|
 
-### 7.CONSOLIDATION OF CONSTRAINTS
+### * CONSOLIDATION OF CONSTRAINTS
 |SL.No|Use of Constraints|User group|[Commom,Unique or Contradictory]
 |-----|------------------|-----------|-------------------------------|
 |1|The machine should have dimensions 1.5*,1.5*,1.5* feet|Client|Unique|
@@ -53,7 +53,7 @@
 |7|500 grams of cream space is required|Client|Unique|
 |8|machine should work continously for 1 hour|Client|Unique|
 
-### 8.CONSOLIDATION OF FUNCTIONS
+### * CONSOLIDATION OF FUNCTIONS
 |SL.No|Use of Constraints|User group|[Common,Unique or Contradictory]|
 |-----|------------------|----------|------------------------------|
 |1|Time buzzer is required|Client|Unique|
