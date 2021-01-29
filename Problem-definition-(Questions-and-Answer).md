@@ -40,7 +40,6 @@
 |4|The machine should be semi-automatic|Client|Unique|
 |5|The machine should be portable|Client|Unique|
 
-
 ### 7.CONSOLIDATION OF CONSTRAINTS
 |SL.No|Use of Constraints|User group|[Commom,Unique or Contradictory]
 |-----|------------------|-----------|-------------------------------|
@@ -52,6 +51,13 @@
 |6|5 biscuits should be produced per minute|Client|Unique|
 |7|500 grams of cream space is required|Client|Unique|
 |8|machine should work continously for 1 hour|Client|Unique|
+
+### C.CONSOLIDATION OF FUNCTIONS
+|SL.No|Use of Constraints|User group|[Common,Unique or Contradictory]|
+|-----|------------------|----------|------------------------------|
+|1|Time buzzer is required|Client|Unique|
+|2|Biscuit sandwich should be stored|Client|Unique|
+|3|Unique sound should be produced when there is no more cream and biscuit|Client|Unique|
 
 
 
