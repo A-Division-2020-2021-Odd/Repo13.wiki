@@ -29,5 +29,18 @@
 |7|How much time would you wait for your order?|20sec||Yes||
 
 
+## CONSOLIDATION OF  OBJECTIVES,CONSTRAINTS AND FUNCTIONS
+
+### 6. CONSOLIDATION OF OBJECTIVES
+|SL.NO| List of OBJECTIVE|User group|[Common,Unique or Contradictory]|
+|-----|------------------|----------|--------------------------------|
+|1|The shape of the biscuit should be circle|Students|Unique|
+|2|The machine should be attractive|Client|Unique|
+|3|Indoor machine|Client|Unique|
+|4|The machine should be semi-automatic|Client|Unique|
+|5|The machine should be portable|Client|Unique|
+
+
+
 
 
