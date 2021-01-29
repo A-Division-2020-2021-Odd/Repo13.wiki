@@ -62,16 +62,13 @@
 
 
 # PROBLEM DEFINITION
-## OBJECTIVE:-   
-###  Design a semi-automatic for hostel canteen,which is able to produce hygenic biscuit sandwiches
- ### which are delicious.The machine should be easily portable and user friendly.
+## OBJECTIVE
+ Design a semi-automatic for hostel canteen,which is able to produce hygenic biscuit sandwiches
+ which are delicious.The machine should be easily portable and user friendly.
 ## CONSTRAINTS:-
-  ###  The machine should not exceed the volume of 1.5 cubic feet and the weight should be approximately 
-###    2 Kg.The biscuit sandwich should be 1 layered and 1 flavoured.The budget should not exceed Rs 4000.
-###    The machine should work continously for 1 hour.
+The machine should not exceed the volume of 1.5 cubic feet and the weight should be approximately 2 Kg.The biscuit sandwich should be 1 layered and 1 flavoured.The budget should not exceed Rs 4000. The machine should work continously for 1 hour.
 ## FUNCTIONS:-
-###  The machine should alert the user when the biscuit sandwich is ready.The biscuit sandwich should stored 
-### in a container.Unique sound should be produced when there is no more cream or biscuits.
+ The machine should alert the user when the biscuit sandwich is ready.The biscuit sandwich should stored in a container.Unique sound should be produced when there is no more cream or biscuits.
 
 
 
