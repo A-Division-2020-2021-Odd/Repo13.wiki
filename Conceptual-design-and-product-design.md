@@ -7,7 +7,7 @@
 |4|Move biscuit|
 |5|Pick biscuit|
 |6|Dispense cream|
-|7|Move biscuit|
+|7|Place biscuit|
 
 # 2.2 FUNCTION TREE
 
@@ -24,8 +24,8 @@
 
 
 # 2.3.1 SUB SYSTEM IDENTIFIER
-### 1) SENSING UNIT
-### 2) MOTOR CONTROLLER
-### 3)INTERFACE UNIT
+ 1) SENSING UNIT
+ 2) MOTOR CONTROL UNIT
+ 3)INTERFACE UNIT
 
 # 2.4 ESTABLISHING MEANS MORPHOLOGICAL CHART
