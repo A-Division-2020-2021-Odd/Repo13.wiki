@@ -1,3 +1,17 @@
+# NEED STATEMENT
+For the hostel students, there is a need of Biscuit Sandwich Machine which can produce sandwiched biscuits by just one click
+
+# List Of Users For Biscuit Sandwich Machine
+* Students
+* Teachers
+* Clients
+* Children
+* Public
+
+
+
+
+
 # Problem Definition
 # * List Of Questions And Answers For User1(Client)
 |Sl.NO |Frame the question and ask your partner| Answer| Objective| Constraints| Function|
