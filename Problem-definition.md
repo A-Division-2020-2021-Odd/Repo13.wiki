@@ -8,7 +8,11 @@ For the hostel students, there is a need of Biscuit Sandwich Machine which can p
 * Children
 * Public
 
-
+# Applications Of This Machine
+* Student Hostels
+* College Canteens
+* Hotels
+* Bakery
 
 
 
