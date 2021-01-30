@@ -9,4 +9,23 @@
 |6|Dispense cream|
 |7|Move biscuit|
 
+# 2.2 FUNCTION TREE
+
 [](![Screenshot (30)](https://user-images.githubusercontent.com/76861465/106126065-eaed6000-6182-11eb-9cf6-5ec7f2a5a77e.png)
+
+# 2.3
+
+
+
+
+
+
+
+
+
+# 2.3.1 SUB SYSTEM IDENTIFIER
+### 1) SENSING UNIT
+### 2) MOTOR CONTROLLER
+### 3)INTERFACE UNIT
+
+# 2.4 ESTABLISHING MEANS MORPHOLOGICAL CHART
