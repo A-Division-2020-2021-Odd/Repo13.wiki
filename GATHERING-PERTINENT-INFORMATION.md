@@ -48,3 +48,21 @@ https://youtu.be/Ml9_oHSplLU
 
 This video shows the alignment of biscuit on the conveyor belt
 
+https://www.youtube.com/watch?v=JxJUPD-Ajnc
+
+This video explains how Hydraulic press works and its mechanism and it also explains force transmission hydraulic press, using water how to lift objects
+
+ https://www.youtube.com/watch?v=e9ua_ZS0L60
+
+Tiny drop RD-CF depositor with rotation and wire cut system
+
+https://www.youtube.com/watch?v=HFENreaVDow&feature=youtu.be
+
+This video shows the stop and go motion of conveyor belt using photoelectric sensor
+
+https://www.biscuitpeople.com/magazine/post/Biscuit-Sandwiching-Machines
+
+
+
+
+
