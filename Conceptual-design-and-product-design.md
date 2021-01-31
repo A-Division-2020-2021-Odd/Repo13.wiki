@@ -26,8 +26,8 @@
 
 
 # 2.3.1 SUB SYSTEM IDENTIFIER
- 1) SENSING UNIT
- 2) MOTOR CONTROL UNIT
- 3)INTERFACE UNIT
+ 1. SENSING UNIT
+ 2. MOTOR CONTROL UNIT                                                                                                                           
+3. INTERFACE UNIT
 
 # 2.4 ESTABLISHING MEANS MORPHOLOGICAL CHART
