@@ -54,13 +54,19 @@ This video explains how Hydraulic press works and its mechanism and it also expl
 
  https://www.youtube.com/watch?v=e9ua_ZS0L60
 
-Tiny drop RD-CF depositor with rotation and wire cut system
+This video shows tiny drop RD-CF depositor with rotation and wire cut system
 
 https://www.youtube.com/watch?v=HFENreaVDow&feature=youtu.be
 
 This video shows the stop and go motion of conveyor belt using photoelectric sensor
 
+Some Other Links Are:-
+
 https://www.biscuitpeople.com/magazine/post/Biscuit-Sandwiching-Machines
+
+https://www.youtube.com/watch?v=Ml9_oHSplLU&feature=youtu.be
+
+
 
 
 
