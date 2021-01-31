@@ -31,3 +31,5 @@
 3. INTERFACE UNIT
 
 # 2.4 ESTABLISHING MEANS MORPHOLOGICAL CHART
+
+![image](https://user-images.githubusercontent.com/76814311/106373860-b1e00600-63a3-11eb-8773-e3930a14fe11.png)
