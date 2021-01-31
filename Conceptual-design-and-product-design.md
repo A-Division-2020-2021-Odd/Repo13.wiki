@@ -17,6 +17,9 @@
 
 # 2.3 Function Clustering
 
+![image](https://user-images.githubusercontent.com/76814311/106374839-a80ed080-63ac-11eb-94c2-4f9c8ba54d30.png)
+
+
 
 
 
@@ -27,9 +30,9 @@
 
 
 # 2.3.1 SUB SYSTEM IDENTIFIER
- 1. SENSING UNIT
- 2. MOTOR CONTROL UNIT                                                                                                                           
-3. INTERFACE UNIT
+ 1. Interface UNIT
+ 2. Sensing Unit                                                                                                                          
+3. Motor Control Unit
 
 # 2.4 ESTABLISHING MEANS MORPHOLOGICAL CHART
 
