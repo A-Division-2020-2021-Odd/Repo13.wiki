@@ -7,7 +7,9 @@
 |4|Move biscuit|
 |5|Pick biscuit|
 |6|Dispense cream|
-|7|Place biscuit|
+|7|Press biscuit|
+|8|Place biscuit|
+|9|Alert message|
 
 # 2.2 FUNCTION TREE
 
