@@ -60,6 +60,7 @@ https://www.youtube.com/watch?v=HFENreaVDow&feature=youtu.be
 
 This video shows the stop and go motion of conveyor belt using photoelectric sensor
 
+
 Some Other Links Are:-
 
 https://www.biscuitpeople.com/magazine/post/Biscuit-Sandwiching-Machines
