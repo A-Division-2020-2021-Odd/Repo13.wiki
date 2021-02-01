@@ -36,4 +36,4 @@
 
 # 2.4 ESTABLISHING MEANS MORPHOLOGICAL CHART
 
-![image](https://user-images.githubusercontent.com/76814311/106373860-b1e00600-63a3-11eb-8773-e3930a14fe11.png)
+![image](https://user-images.githubusercontent.com/76814311/106497658-59645200-64e4-11eb-9ef4-233e8c7738e8.png)
