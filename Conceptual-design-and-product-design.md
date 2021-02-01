@@ -13,7 +13,7 @@
 
 # 2.2 FUNCTION TREE
 
-https://github.com/A-Division-2020-2021-Odd/Repo13/issues/1#issue-797919773
+![image](https://user-images.githubusercontent.com/76861465/106413909-482e2d80-6471-11eb-96a3-789d627098f6.png)
 
 # 2.3 Function Clustering
 
