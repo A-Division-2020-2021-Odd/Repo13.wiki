@@ -5,7 +5,8 @@ For the hostel students, there is a need of biscuit sandwich machine which can p
 
 ## Introduction:
  A Biscuit Sandwich machine produce sandwiched biscuit with cream in between 2 biscuits with the use of mechanical components like motors, gears, sensors.
-in order to design and build biscuit sandwich machine one must obtain myriad of crucial skills, including knowledge of electrical and mechanical engineering, computer science. From programming micro controllers to using motors, gears and sensors we still have an artistic mind about look, feel, transportability etc.
+in order to design and build biscuit sandwich machine one must obtain 
+myriad of crucial skills, including knowledge of electrical and mechanical engineering, computer science. From programming micro controllers to using motors, gears and sensors we still have an artistic mind about look, feel, transportability etc.
 
 ## Advantages of Biscuit Sandwich Machine:
 
@@ -67,9 +68,12 @@ https://www.biscuitpeople.com/magazine/post/Biscuit-Sandwiching-Machines
 
 https://www.youtube.com/watch?v=Ml9_oHSplLU&feature=youtu.be
 
+https://images.app.goo.gl/2p1vfA8sKdkbEzN17
+https://images.app.goo.gl/4DbEhDUTQyqiQKFZA
 
+https://www.amazon.in/dp/B07VNLSBPM/ref=cm_sw_r_wa_apa_fabc_BTBSEHZTE6XDCXB7X68H?_encoding=UTF8&psc=1
 
+https://images.app.goo.gl/cXckW97XWj4Pbt2x8
 
-
-
+https://images.app.goo.gl/5U94wQmysTnwaWBe7
 
