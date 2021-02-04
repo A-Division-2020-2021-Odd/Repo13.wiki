@@ -18,5 +18,5 @@
 |Use of Standard Parts| 6 | 0 | Datum | + | ++ | 
 |Cost| 5 | ++ | Datum | - | + |
 |+Score| | 19 | 0 |
-|-Score| | -8 | | 0 |
+|-Score| | -8 | 0 |
 |Total| | 11 | 0 |
