@@ -12,11 +12,11 @@
 
 |objectives | Weightage | Design Idea 1 | Design Idea 2 | Design Idea 3| Design Idea 4 |
 |-----------|-----------|---------------|---------------|--------------|---------------|
-|Safety| 8 | - | Datum | + | - |
-|Ease of use| 9 | + | Datum | - | ++ |
-|portability| 4 | 0 | Datum | 0 | + |
-|Use of Standard Parts| 6 | 0 | Datum | + | ++ | 
+|Safety| 8 | +| Datum | + | - |
+|Ease of use| 9 | + | Datum | - | + |
+|portability| 4 | ++ | Datum | 0 | + |
+|Use of Standard Parts| 6 | ++| Datum | + | + | 
 |Cost| 5 | ++ | Datum | - | + |
-|+Score| | 19 | 0 |
-|-Score| | -8 | 0 |
-|Total| | 11 | 0 |
+|+Score| | 47 | 0 |
+|-Score| | 0 | 0 |
+|Total| | 47| 0 |
